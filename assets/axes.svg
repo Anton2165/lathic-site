@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" fill="none" stroke="#7186a4">
+  <!-- Building axes projected with the same camera as the steelwork. -->
+  <g opacity=".39" stroke-width="1" stroke-dasharray="6 7">
+    <path d="M365 668l-406-213"/>
+    <path d="M507 631.75l-406-213"/>
+    <path d="M649 595.5l-406-213"/>
+    <path d="M791 559.25l-406-213"/>
+    <path d="M933 523l-406-213"/>
+    <path d="M67 512l747-191"/>
+    <path d="M166.32999999999998 564l747-191"/>
+    <path d="M265.65999999999997 616l747-191"/>
+    <path d="M364.99 668l747-191"/>
+  </g>
+  <g stroke-width="1.25" opacity=".69">
+    <path d="M17 525l298 156m100 13 568-145"/>
+    <path d="M365 668l68 35.6m-26-1 16-17"/>
+    <path d="M507 631.75l68 35.6m-26-1 16-17"/>
+    <path d="M649 595.5l68 35.6m-26-1 16-17"/>
+    <path d="M791 559.25l68 35.6m-26-1 16-17"/>
+    <path d="M933 523l68 35.6m-26-1 16-17"/>
+    <path d="M67 512l-65 16.6m7 4 16-16"/>
+    <path d="M166.32999999999998 564l-65 16.6m7 4 16-16"/>
+    <path d="M265.65999999999997 616l-65 16.6m7 4 16-16"/>
+    <path d="M364.99 668l-65 16.6m7 4 16-16"/>
+  </g>
+  <g stroke="none" fill="#627792" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" letter-spacing="1">
+    <text transform="translate(701 648) rotate(-14.32)">24 000</text>
+    <text transform="translate(150 626) rotate(27.6)">18 000</text>
+  </g>
+</svg>
